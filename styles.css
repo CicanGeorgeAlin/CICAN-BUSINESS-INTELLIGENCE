@@ -116,3 +116,7 @@ body{background:var(--cream);color:var(--ink)}
 .coffee-gate small{display:block;font-size:10px;line-height:1.7;color:#69717d}
 @media(max-width:850px){.motto-layout{grid-template-columns:1fr;gap:25px}.motto-art{max-width:620px;margin:0 auto}.motto-art img{max-height:none}.motto-copy h2{margin:10px 0}}
 @media(max-width:520px){.motto-section{padding:48px 0 58px}.motto-layout{gap:20px}.coffee-gate{padding:19px}.coffee-button,.email-after-coffee{width:100%;justify-content:center;text-align:center}}
+
+/* Avoid repeating the hero portrait in the consultant introduction */
+.present.present-text-only{grid-template-columns:1fr;max-width:900px;margin:0 auto 42px;padding:clamp(24px,4vw,46px)}
+.present.present-text-only>div{max-width:760px}
