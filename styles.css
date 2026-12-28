@@ -148,3 +148,18 @@ footer{background:var(--ink);color:white;padding:28px 0}
 .portrait-label a{font-size:10px;font-weight:700;text-decoration:underline;text-underline-offset:3px;color:var(--ink)}
 .portrait-label a:hover{color:#8f4039}
 @media(prefers-reduced-motion:reduce){.portrait-art-link img{transition:none}}
+
+
+/* Motto and realistic timing section */
+.statement .eyebrow{color:#477a41;margin:0 0 18px}
+.statement blockquote{max-width:980px}
+.timing-note{background:#fffdf8;padding:88px 0}
+.timing-grid{display:grid;grid-template-columns:1fr .9fr;gap:55px;align-items:center}
+.timing-grid h2{font-size:clamp(36px,4.5vw,58px);margin:18px 0}
+.timing-grid>div>p:not(.eyebrow){font-size:14px;line-height:1.9;color:#59616d;max-width:570px}
+.timing-grid aside{background:#d7c9ff;padding:32px;border-radius:14px 65px 14px 14px}
+.timing-mark{font-size:9px;letter-spacing:.18em;font-weight:800;color:#55428e}
+.timing-grid aside h3{font:800 clamp(22px,2.7vw,32px)/1.3 Manrope;letter-spacing:-.04em;margin:22px 0 12px}
+.timing-grid aside p{font-size:12px;line-height:1.85;color:#4f4960}
+.timing-grid aside small{display:block;margin-top:22px;font-size:9px;letter-spacing:.13em;font-weight:800;color:#55428e}
+@media(max-width:850px){.timing-grid{grid-template-columns:1fr;gap:28px}.timing-note{padding:70px 0}}
