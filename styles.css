@@ -68,3 +68,16 @@ body{background:var(--cream);color:var(--ink)}
  .story-intro{margin-bottom:35px}
 }
 @media(max-width:360px){.portrait-pair{gap:7px}.roots-facts{grid-template-columns:1fr}.actions .button{padding:14px 15px}}
+
+
+/* Personal clarity and privacy section */
+.about-me{background:var(--cream,#fff9ed)}
+.clarity-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:34px}
+.clarity-card{position:relative;padding:clamp(24px,4vw,42px);border:1px solid rgba(30,35,45,.10);border-radius:24px;overflow:hidden}
+.wealth-card{background:#ffe5d9}
+.family-card{background:#e5efff}
+.clarity-symbol{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#fff;font-size:25px;font-weight:800;margin-bottom:26px}
+.clarity-card h2{font-size:clamp(28px,3.3vw,42px);line-height:1.08;letter-spacing:-.045em;margin:10px 0 18px}
+.clarity-card p:not(.eyebrow){line-height:1.75;max-width:62ch}
+.privacy-line{margin:24px 0 0;padding:17px 20px;border-left:4px solid #8a78d6;background:rgba(255,255,255,.72);font-weight:700}
+@media(max-width:700px){.clarity-grid{grid-template-columns:1fr;gap:14px}.clarity-card{padding:24px 20px;border-radius:18px}.clarity-symbol{margin-bottom:18px}}
