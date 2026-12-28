@@ -120,3 +120,61 @@ body{background:var(--cream);color:var(--ink)}
 /* Avoid repeating the hero portrait in the consultant introduction */
 .present.present-text-only{grid-template-columns:1fr;max-width:900px;margin:0 auto 42px;padding:clamp(24px,4vw,46px)}
 .present.present-text-only>div{max-width:760px}
+
+/* Childhood story: curated photo essay with varied scale and restrained captions */
+.photo-essay{position:relative;display:grid;gap:clamp(34px,6vw,76px);margin:54px auto 10px;max-width:1040px}
+.photo-essay:before{content:"";position:absolute;left:50%;top:20px;bottom:30px;width:1px;background:linear-gradient(to bottom,transparent,#d8d0c3 7%,#d8d0c3 93%,transparent);pointer-events:none}
+.photo-essay .memory{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(26px,5vw,58px);align-items:center;margin:0}
+.photo-essay .memory.reverse{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}
+.photo-essay .memory.reverse .memory-photo{order:2}
+.photo-essay .memory-photo{position:relative;min-width:0;padding:10px;background:#fffdf8;border:1px solid #e8e1d7;box-shadow:0 16px 35px rgba(32,36,44,.10);transform:rotate(-1.2deg)}
+.photo-essay .memory.reverse .memory-photo{transform:rotate(1.2deg)}
+.photo-essay .memory-photo img{display:block;width:100%;height:clamp(280px,35vw,430px);object-fit:cover;border-radius:4px}
+.memory-photo-label{position:absolute;left:18px;top:18px;padding:7px 10px;background:#20242c;color:#fff;font-size:8px;font-weight:800;letter-spacing:.14em}
+.photo-essay .memory-copy{max-width:430px;padding:22px 4px}
+.photo-essay .memory-copy h3{font-size:clamp(25px,3vw,37px)}
+.photo-essay .memory-copy p{font-size:13px;line-height:1.9}
+.photo-essay .memory-copy small{display:inline-block;margin-top:8px}
+.memory-gallery{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;grid-template-rows:auto auto;gap:18px;align-items:start;padding:28px;background:#f5eee3;border-radius:18px}
+.memory-gallery-heading{grid-column:1/-1;display:flex;justify-content:space-between;align-items:end;gap:20px;padding:0 2px 6px}
+.memory-gallery-heading span{font-size:9px;letter-spacing:.17em;font-weight:800;color:#e16f66}
+.memory-gallery-heading p{margin:0;font:700 14px Manrope;color:#59616d}
+.memory-tile{min-width:0;margin:0;padding:9px;background:#fffdf8;box-shadow:0 9px 22px rgba(32,36,44,.08)}
+.memory-tile img{display:block;width:100%;height:clamp(190px,24vw,285px);object-fit:cover}
+.memory-tile figcaption{padding:10px 4px 3px;font-size:9px;font-weight:800;letter-spacing:.1em;color:#687080;text-transform:uppercase}
+.memory-tile-wide{transform:translateY(12px) rotate(-.8deg)}
+.memory-tile:not(.memory-tile-wide){transform:rotate(1deg)}
+.memory-tile:nth-of-type(4){transform:rotate(-1deg)}
+.memory-tile:nth-of-type(5){transform:translateY(12px) rotate(.8deg)}
+.memory-closing{grid-template-columns:1.2fr .8fr!important;background:#e6f2e4;padding:clamp(25px,4vw,42px);border-radius:16px}
+.memory-closing-mark{display:flex;flex-direction:column;align-items:flex-start;gap:5px;padding:18px 22px;background:#fffdf8;border-radius:12px}
+.memory-closing-mark span{font-size:8px;font-weight:800;letter-spacing:.2em;color:#e16f66}
+.memory-closing-mark strong{font:800 clamp(21px,3vw,34px)/1 Manrope;letter-spacing:-.05em}
+.memory-closing-mark i{font-style:normal;font-size:25px;color:#8a78d6;margin:4px 0}
+@media(max-width:850px){
+ .photo-essay:before{left:10px}
+ .photo-essay .memory,.photo-essay .memory.reverse,.photo-essay .memory-closing{grid-template-columns:1fr!important;gap:16px}
+ .photo-essay .memory.reverse .memory-photo{order:0}
+ .photo-essay .memory-photo{max-width:620px;margin-left:20px}
+ .photo-essay .memory-photo img{height:clamp(260px,58vw,410px)}
+ .photo-essay .memory-copy{padding:8px 10px 0 30px;max-width:680px}
+ .memory-gallery{margin-left:20px;padding:18px;gap:12px}
+ .memory-tile img{height:clamp(170px,32vw,250px)}
+ .memory-closing-mark{flex-direction:row;align-items:center;flex-wrap:wrap;gap:10px 16px}
+ .memory-closing-mark i{transform:rotate(-90deg)}
+}
+@media(max-width:520px){
+ .photo-essay{gap:38px;margin-top:38px}
+ .photo-essay .memory-photo{margin-left:18px;padding:7px}
+ .photo-essay .memory-photo img{height:270px}
+ .photo-essay .memory-copy{padding-left:27px}
+ .memory-gallery{grid-template-columns:1fr 1fr;margin-left:18px;padding:12px;border-radius:13px;gap:10px}
+ .memory-gallery-heading{display:block}
+ .memory-gallery-heading p{margin-top:7px;font-size:12px}
+ .memory-tile{padding:6px}
+ .memory-tile img{height:155px}
+ .memory-tile-wide{transform:none}
+ .memory-tile:not(.memory-tile-wide){transform:none}
+ .memory-tile figcaption{font-size:8px;line-height:1.4}
+ .memory-closing{padding:22px 17px}
+}
