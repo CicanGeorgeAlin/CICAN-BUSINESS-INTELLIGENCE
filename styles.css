@@ -139,3 +139,12 @@ footer{background:var(--ink);color:white;padding:28px 0}
  .example{padding:23px}.present img{height:340px}.foot{align-items:flex-start;flex-direction:column}.portrait-label{left:-7px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* Founder artwork connection */
+.portrait-art-link{display:block;width:100%;height:100%;cursor:zoom-in}
+.portrait-art-link img{transition:transform .45s ease,filter .45s ease}
+.portrait-art-link:hover img{transform:scale(1.025);filter:contrast(1.04)}
+.portrait-label a{font-size:10px;font-weight:700;text-decoration:underline;text-underline-offset:3px;color:var(--ink)}
+.portrait-label a:hover{color:#8f4039}
+@media(prefers-reduced-motion:reduce){.portrait-art-link img{transition:none}}
