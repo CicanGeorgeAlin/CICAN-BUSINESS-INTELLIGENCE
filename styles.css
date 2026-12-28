@@ -258,3 +258,35 @@ body{background:var(--cream);color:var(--ink)}
   .memory-tile{height:auto;align-self:start}
   .memory-tile img{height:auto;max-height:260px}
 }
+
+/* Less-is-more editorial hierarchy */
+.motto-section{padding:48px 0 58px}
+.motto-layout{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(28px,5vw,58px);max-width:1040px}
+.motto-art{display:flex;align-items:center;justify-content:center}
+.motto-art img{display:block;width:auto;max-width:100%;height:auto;max-height:490px;object-fit:contain;box-shadow:0 12px 28px rgba(32,36,44,.09)}
+.motto-copy h2{font-size:clamp(32px,4vw,48px);margin:12px 0}
+.motto-copy blockquote{font-size:clamp(18px,1.8vw,22px);line-height:1.42;margin:12px 0}
+.motto-explainer{font-size:12px;line-height:1.75;max-width:52ch}
+.story-intro{margin-bottom:26px}
+.photo-essay{margin-top:32px;gap:clamp(30px,4vw,52px)}
+.photo-essay .memory-copy p{max-width:52ch}
+.memory-gallery{padding:22px;gap:14px}
+.memory-gallery-heading p{font-size:12px}
+.memory-tile figcaption{font-size:8px;letter-spacing:.08em}
+.faq-heading{margin:18px 0 24px}
+.faq-list summary{font-size:14px}
+.faq-list details p{font-size:12px}
+@media(max-width:850px){
+ .motto-layout{grid-template-columns:minmax(0,1fr);gap:20px}
+ .motto-art img{max-height:420px;width:auto;max-width:100%}
+ .motto-copy{max-width:680px}
+}
+@media(max-width:520px){
+ .motto-section{padding:36px 0 42px}
+ .motto-layout{gap:16px}
+ .motto-art img{max-height:340px;width:auto;max-width:100%}
+ .motto-copy h2{font-size:34px}
+ .motto-copy blockquote{font-size:18px}
+ .motto-explainer{font-size:12px}
+ .memory-gallery{padding:10px;gap:9px}
+}
