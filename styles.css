@@ -222,3 +222,39 @@ body{background:var(--cream);color:var(--ink)}
   .photo-essay .memory-photo{max-width:calc(100% - 18px)}
   .memory-gallery{width:calc(100% - 18px)}
 }
+
+/* Family album image preservation: never crop the original photographs */
+.photo-essay .memory-photo{overflow:hidden}
+.photo-essay .memory-photo img{
+  width:100%;
+  height:auto;
+  max-height:560px;
+  aspect-ratio:auto;
+  object-fit:contain;
+  object-position:center center;
+  background:#eee9df;
+}
+.photo-essay .memory-photo{transform:none}
+.photo-essay .memory.reverse .memory-photo{transform:none}
+.memory-tile{overflow:hidden}
+.memory-tile img{
+  width:100%;
+  height:auto;
+  max-height:360px;
+  aspect-ratio:auto;
+  object-fit:contain;
+  object-position:center center;
+  background:#eee9df;
+}
+.memory-tile-wide,.memory-tile:not(.memory-tile-wide),.memory-tile:nth-of-type(4),.memory-tile:nth-of-type(5){transform:none}
+@media(max-width:850px){
+  .photo-essay .memory-photo img{height:auto;max-height:520px}
+  .memory-tile img{height:auto;max-height:320px}
+}
+@media(max-width:520px){
+  .photo-essay .memory-photo{max-width:calc(100% - 18px);padding:6px}
+  .photo-essay .memory-photo img{height:auto;max-height:440px}
+  .memory-gallery{align-items:start}
+  .memory-tile{height:auto;align-self:start}
+  .memory-tile img{height:auto;max-height:260px}
+}
