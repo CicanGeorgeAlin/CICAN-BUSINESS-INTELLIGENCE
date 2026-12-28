@@ -98,3 +98,21 @@ body{background:var(--cream);color:var(--ink)}
 
 .academy-practice{padding:88px 0;background:#e6f7fb}.academy-practice h2{font:800 clamp(38px,4.5vw,58px)/1.05 Manrope;letter-spacing:-.06em;margin:28px 0}.practice-intro{max-width:760px;font-size:15px;line-height:1.8;color:#59616d}.practice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:32px 0}.practice-grid article{background:#fffdf8;padding:24px;border-radius:12px}.practice-grid b,.practice-task>b{font-size:9px;letter-spacing:.15em;color:#e16f66}.practice-grid h3{font:800 19px Manrope;margin:22px 0 8px}.practice-grid p,.practice-task p{font-size:12px;line-height:1.85;color:#59616d}.practice-task{padding:25px;background:#fff4d8;border-radius:12px}
 @media(max-width:700px){.practice-grid{grid-template-columns:1fr}.academy-practice{padding:62px 0}}
+
+/* Photo-led motto layout: use the supplied full artwork as the signature */
+.motto-section{padding:76px 0 84px;background:#fffdf8}
+.motto-layout{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,64px);align-items:center}
+.motto-art img{display:block;width:100%;height:auto;max-height:690px;object-fit:contain;object-position:center;border:1px solid #d8d8d8;box-shadow:0 16px 38px rgba(32,36,44,.12);background:#fff}
+.motto-copy h2{font:800 clamp(36px,4.5vw,58px)/1.02 Manrope;letter-spacing:-.06em;margin:20px 0}
+.motto-copy blockquote{font:700 clamp(19px,2.1vw,26px)/1.45 Georgia,serif;font-style:italic;color:#20242c;margin:18px 0}
+.motto-signature{display:block;margin-top:22px;font-size:9px;font-weight:800;letter-spacing:.18em;color:#e16f66}
+.motto-explainer{font-size:13px;line-height:1.85;color:#667080}
+.coffee-gate{margin:22px 0;padding:24px;background:#fff4d8;border:1px solid rgba(32,36,44,.12);border-radius:14px}
+.coffee-gate h4{font:800 clamp(23px,3vw,32px)/1.1 Manrope;margin:10px 0}
+.coffee-gate p{font-size:12px;line-height:1.8;color:#505d68}
+.coffee-button{display:inline-flex;margin:12px 0}
+.coffee-next{padding:14px 0 4px;border-top:1px solid #e6d9b8}
+.email-after-coffee{display:inline-flex;margin:4px 0 12px}
+.coffee-gate small{display:block;font-size:10px;line-height:1.7;color:#69717d}
+@media(max-width:850px){.motto-layout{grid-template-columns:1fr;gap:25px}.motto-art{max-width:620px;margin:0 auto}.motto-art img{max-height:none}.motto-copy h2{margin:10px 0}}
+@media(max-width:520px){.motto-section{padding:48px 0 58px}.motto-layout{gap:20px}.coffee-gate{padding:19px}.coffee-button,.email-after-coffee{width:100%;justify-content:center;text-align:center}}
